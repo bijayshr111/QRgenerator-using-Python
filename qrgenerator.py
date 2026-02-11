@@ -18,8 +18,10 @@ picHERE = qrcode.QRCode(
 picHERE.add_data(data)
 picHERE.make(fit=True)
 
-# Generate colored image
+# Generate colored image, default settings below
 img = picHERE.make_image(fill_color="black", back_color="white")
+
+
 qr_image_name = str(input("type the name to save qrcode as :"))
 img.save(qr_image_name + ".jpg")
 print(f'Your Custom QR code saved as  {qr_image_name}.jpg ')
